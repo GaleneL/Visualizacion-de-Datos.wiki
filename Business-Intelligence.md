@@ -45,5 +45,10 @@ Ejemplo de un reporte utilizando KPI's:
 
 ![kpi2](https://user-images.githubusercontent.com/86707868/200644099-5d53b50e-15f5-4b6b-8a78-7b899a0f2f6a.JPG)
 
+# Mejora Continua
+- Realiza reportes y busca data sets continuamente para practicar
+- Muestra tus reportes sin miedo solicitando feedback
+- Crea historias al contar tus descubrimientos
+
 
 
