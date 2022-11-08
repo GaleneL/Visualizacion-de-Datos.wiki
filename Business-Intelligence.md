@@ -26,5 +26,24 @@ Se debe estandarizar el formato de los datos, darle estructura y hacer que los d
 ## Exploración de datos
 Pasar el tiempo para encontrar las respuestas a nuestras hipótesis, patrones que no conocíamos o reformular hipótesis. Crear el storytelling evitando errores y sesgos, nuestra opinión no importa en este caso. Buscar razones tras una hipótesis y mostrarlas mediante gráficas, preguntarse por qué los datos se comportan de cierta manera igualmente.
 
+## Creación de gráficas y visualizaciones
+Su objetivo es entregar mensajes e información de manera sencilla. Preguntarse qué tipo de gráfica se adapta mejor a mi mensaje y definir quién es la audiencia es fundamental.
+- Reportes: facilita la toma de decisiones y evita la pérdida de tiempo. Hay que enfocar tus resultados en un tema.
+
+## KPI
+Key Performance Indicator. Ayudar a saber si podemos mejorar o no dentro del proyecto. Dependen del área donde estés y miden el rendimiento. Al hacer un KPI se hace mediante la metodología SMART
+- Específicos
+- Medibles
+- Alcanzables
+- Relevantes
+- Escalables en el tiempo
+La siguiente imagen muestra la anatomía de un KPI:
+
+![kpi](https://user-images.githubusercontent.com/86707868/200643791-ef5ef2b6-774b-448a-8e65-a95ad7cc450f.JPG)
+
+Ejemplo de un reporte utilizando KPI's:
+
+![kpi2](https://user-images.githubusercontent.com/86707868/200644099-5d53b50e-15f5-4b6b-8a78-7b899a0f2f6a.JPG)
+
 
 
